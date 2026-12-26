@@ -23,7 +23,7 @@
 tar xzf dotgo_*_*.tar.gz && sudo mv dotgo_*/dotgo /usr/local/bin/
 ```
 
-یا از سورس بساز (Go 1.24 به بالا):
+یا از سورس بساز (Go 1.26 به بالا):
 
 ```sh
 go install github.com/arian24b/dotgo/cmd/dotgo@latest
