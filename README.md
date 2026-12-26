@@ -23,7 +23,7 @@ Download the archive for your OS/CPU from the [latest release](../../releases/la
 tar xzf dotgo_*_*.tar.gz && sudo mv dotgo_*/dotgo /usr/local/bin/
 ```
 
-or build from source (Go 1.24+):
+or build from source (Go 1.26+):
 
 ```sh
 go install github.com/arian24b/dotgo/cmd/dotgo@latest
